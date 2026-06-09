@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Rivera | AI Content Writer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+  <!-- Hero -->
+  <header class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white py-20">
+    <div class="max-w-4xl mx-auto text-center px-6">
+      <h1 class="text-5xl font-bold mb-4">I turn your ideas into <span class="text-yellow-300">high-converting content</span></h1>
+      <p class="text-xl mb-8">AI-Powered Content Writing & Copywriting for Coaches, Creators & E-commerce Brands</p>
+      <a href="#contact" class="bg-white text-indigo-600 font-semibold px-8 py-4 rounded-full text-lg hover:bg-yellow-300 hover:text-gray-900 transition">
+        Get Your Free Content Audit →
+      </a>
+    </div>
+  </header>
+
+  <!-- Services -->
+  <section class="py-16 bg-white">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-12">What I Offer</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-gray-50 p-8 rounded-2xl">
+          <h3 class="text-2xl font-semibold mb-4">Monthly Content Retainer</h3>
+          <p class="text-4xl font-bold text-indigo-600 mb-4">$750<span class="text-sm font-normal">/mo</span></p>
+          <ul class="space-y-3 mb-8">
+            <li>✅ 8 Blog Posts + Social Content</li>
+            <li>✅ SEO Optimized</li>
+            <li>✅ Human + AI Quality</li>
+            <li>✅ Unlimited Revisions</li>
+          </ul>
+          <button onclick="document.getElementById('contact').scrollIntoView()" class="w-full bg-indigo-600 text-white py-3 rounded-xl font-medium">Choose Plan</button>
+        </div>
+        
+        <div class="bg-gray-50 p-8 rounded-2xl border-2 border-indigo-600">
+          <h3 class="text-2xl font-semibold mb-4">LinkedIn Ghostwriting</h3>
+          <p class="text-4xl font-bold text-indigo-600 mb-4">$450<span class="text-sm font-normal">/mo</span></p>
+          <ul class="space-y-3 mb-8">
+            <li>✅ 12 Posts + Comments</li>
+            <li>✅ Personal Brand Voice</li>
+            <li>✅ Lead Generation Focus</li>
+          </ul>
+          <button onclick="document.getElementById('contact').scrollIntoView()" class="w-full bg-indigo-600 text-white py-3 rounded-xl font-medium">Choose Plan</button>
+        </div>
+        
+        <div class="bg-gray-50 p-8 rounded-2xl">
+          <h3 class="text-2xl font-semibold mb-4">One-Time Projects</h3>
+          <p class="text-4xl font-bold text-indigo-600 mb-4">$99+</p>
+          <ul class="space-y-3 mb-8">
+            <li>✅ Sales Pages</li>
+            <li>✅ Email Sequences</li>
+            <li>✅ Product Descriptions</li>
+          </ul>
+          <button onclick="document.getElementById('contact').scrollIntoView()" class="w-full bg-indigo-600 text-white py-3 rounded-xl font-medium">Get Quote</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio / Samples -->
+  <section class="py-16 bg-gray-100">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-12">Recent Work</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-white p-6 rounded-2xl shadow">
+          <h3 class="font-semibold">Fitness Coach Blog Series</h3>
+          <p class="text-sm text-gray-500 mt-2">"Increased organic traffic by 340% in 6 weeks..."</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow">
+          <h3 class="font-semibold">E-commerce Product Pages</h3>
+          <p class="text-sm text-gray-500 mt-2">"Doubled conversion rate on main product line"</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 bg-white">
+    <div class="max-w-2xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-6">Ready to 10x Your Content?</h2>
+      <p class="text-xl mb-10">Book a free 15-minute strategy call</p>
+      
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="space-y-6">
+        <input type="text" name="name" placeholder="Your Name" required class="w-full px-6 py-4 border rounded-2xl focus:outline-none focus:border-indigo-600">
+        <input type="email" name="email" placeholder="Business Email" required class="w-full px-6 py-4 border rounded-2xl focus:outline-none focus:border-indigo-600">
+        <textarea name="message" placeholder="Tell me about your content needs..." rows="5" class="w-full px-6 py-4 border rounded-2xl focus:outline-none focus:border-indigo-600"></textarea>
+        <button type="submit" class="w-full bg-gradient-to-r from-blue-600 to-indigo-600 text-white py-5 rounded-2xl font-semibold text-lg">Send Message →</button>
+      </form>
+      
+      <p class="mt-8 text-gray-500">Or email me directly: <strong>yourname@proton.me</strong></p>
+    </div>
+  </section>
+
+  <footer class="bg-gray-900 text-white py-8 text-center">
+    <p>© 2026 AI Content Pro • Built in one afternoon</p>
+  </footer>
+</body>
+</html>
